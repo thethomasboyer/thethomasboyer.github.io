@@ -69,7 +69,7 @@ ninja.data = [{
     },{
       id: "publication-myara2026xfactors",
       title: "XFACTORS: Disentangled Information Bottleneck via Contrastive Supervision",
-      description: "Alexandre Myara, Nicolas Bourriez, Thomas Boyer, Thomas Lemercier, Ihab Bendidi, Auguste Genovesio - NeurIPS Workshop on Interpretability for Discovery, 2026",
+      description: "Alexandre Myara, Nicolas Bourriez, Thomas Boyer, Thomas Lemercier, Ihab Bendidi, Auguste Genovesio - NeurIPS, Interp4Discovery workshop, 2026",
       section: "Publications",
       handler: () => {
         window.location.href = "/publications/#myara2026xfactors";
