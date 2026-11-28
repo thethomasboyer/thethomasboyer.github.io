@@ -113,41 +113,39 @@
             return text
               .toLowerCase()
               .trim()
-              .replace(/[^\w\s-]/g, "")
-              .replace(/\s+/g, "-")
-              .replace(/-+/g, "-");
+              .replace(/[^\w\s-]/g, '')
+              .replace(/\s+/g, '-')
+              .replace(/-+/g, '-');
           }
 
           function buildToc() {
-            var article = document.querySelector("d-article");
-            var toc = document.querySelector("[data-generated-toc]");
+            var article = document.querySelector('d-article');
+            var toc = document.querySelector('[data-generated-toc]');
             if (!article || !toc) return;
 
-            var headings = Array.prototype.slice
-              .call(article.querySelectorAll("h2, h3"))
-              .filter(function (heading) {
-                return !heading.closest("d-contents");
-              });
+            var headings = Array.prototype.slice.call(article.querySelectorAll('h2, h3')).filter(function (heading) {
+              return !heading.closest('d-contents');
+            });
 
             if (!headings.length) {
-              var contents = toc.closest("d-contents");
+              var contents = toc.closest('d-contents');
               if (contents) contents.remove();
               return;
             }
 
-            toc.innerHTML = "";
+            toc.innerHTML = '';
             headings.forEach(function (heading) {
               if (!heading.id) heading.id = slugify(heading.textContent);
-              var link = document.createElement("a");
-              link.className = "toc-entry toc-" + heading.tagName.toLowerCase();
-              link.href = "#" + heading.id;
+              var link = document.createElement('a');
+              link.className = 'toc-entry toc-' + heading.tagName.toLowerCase();
+              link.href = '#' + heading.id;
               link.textContent = heading.textContent;
               toc.appendChild(link);
             });
           }
 
-          if (document.readyState === "loading") {
-            document.addEventListener("DOMContentLoaded", buildToc);
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', buildToc);
           } else {
             buildToc();
           }

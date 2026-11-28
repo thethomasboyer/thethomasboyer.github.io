@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 
+subtitle:
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -18,7 +18,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a PhD candidate at the [*Institut de Biologie de l'École Normale Supérieure*](https://www.ibens.bio.ens.psl.eu), under the supervision of [Auguste Genovesio](https://www.ibens.bio.ens.psl.eu/spip.php?article142).
+I'm a PhD candidate at the [_Institut de Biologie de l'École Normale Supérieure_](https://www.ibens.bio.ens.psl.eu), under the supervision of [Auguste Genovesio](https://www.ibens.bio.ens.psl.eu/spip.php?article142).
 
 I'm currently working on generating visual dynamics of cellular systems from purely time-unpaired imaging data.
 

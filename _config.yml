@@ -168,56 +168,56 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: [ "_pages", "_scripts" ]
+include: ["_pages", "_scripts"]
 exclude:
-- bin/
-- CONTRIBUTING.md
-- CUSTOMIZE.md
-- Dockerfile
-- docker-compose.yml
-- docker-compose-slim.yml
-- FAQ.md
-- Gemfile
-- Gemfile.lock
-- INSTALL.md
-- LICENSE
-- lighthouse_results/
-- package.json
-- package-lock.json
-- _pages/about_einstein.md
-- purgecss.config.js
-- README.md
-- readme_preview/
-- vendor
+  - bin/
+  - CONTRIBUTING.md
+  - CUSTOMIZE.md
+  - Dockerfile
+  - docker-compose.yml
+  - docker-compose-slim.yml
+  - FAQ.md
+  - Gemfile
+  - Gemfile.lock
+  - INSTALL.md
+  - LICENSE
+  - lighthouse_results/
+  - package.json
+  - package-lock.json
+  - _pages/about_einstein.md
+  - purgecss.config.js
+  - README.md
+  - readme_preview/
+  - vendor
 keep_files:
-- CNAME
-- .nojekyll
+  - CNAME
+  - .nojekyll
 
 # Plug-ins
 plugins:
-- jekyll-archives
-- jekyll-email-protect
-- jekyll-feed
-- jekyll-imagemagick
-- jekyll-jupyter-notebook
-- jekyll-link-attributes
-- jekyll-minifier
-- jekyll-paginate-v2
-- jekyll-regex-replace
-- jekyll/scholar
-- jekyll-sitemap
-- jekyll-tabs
-- jekyll-terser
-- jekyll-toc
-- jekyll-twitter-plugin
-- jemoji
+  - jekyll-archives
+  - jekyll-email-protect
+  - jekyll-feed
+  - jekyll-imagemagick
+  - jekyll-jupyter-notebook
+  - jekyll-link-attributes
+  - jekyll-minifier
+  - jekyll-paginate-v2
+  - jekyll-regex-replace
+  - jekyll/scholar
+  - jekyll-sitemap
+  - jekyll-tabs
+  - jekyll-terser
+  - jekyll-toc
+  - jekyll-twitter-plugin
+  - jemoji
 
 # Sitemap settings
 defaults:
-- scope:
-    path: "assets"
-  values:
-    sitemap: false
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
@@ -244,7 +244,7 @@ terser:
 # -----------------------------------------------------------------------------
 
 jekyll-archives:
-  enabled: [ year, tags, categories ] # enables year, tag and category archives (remove if you need to disable one of them).
+  enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
   layouts:
     year: archive-year
     tag: archive-tag
@@ -262,8 +262,8 @@ display_categories: [] # these categories will be displayed on the front page of
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [ Boyer ]
-  first_name: [ Thomas ]
+  last_name: [Boyer]
+  first_name: [Thomas]
 
   style: apa
   locale: en
@@ -274,7 +274,7 @@ scholar:
   # Note: if you have latex math in your bibtex, the latex filter
   # preprocessing may conflict with MathJAX if the latter is enabled.
   # See https://github.com/alshedivat/al-folio/issues/357.
-  bibtex_filters: [ latex, smallcaps, superscript ]
+  bibtex_filters: [latex, smallcaps, superscript]
 
   replace_strings: true
   join_strings: true
@@ -297,7 +297,36 @@ enable_publication_badges:
   inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
-filtered_bibtex_keywords: [ abbr, abstract, additional_info, altmetric, annotation, arxiv, award, award_name, biorxiv, bibtex_show, blog, code, conference, equal_contribution, google_scholar_id, html, inspirehep_id, pdf, poster, preview, selected, slides, sort_order, supp, venue, video, website ]
+filtered_bibtex_keywords:
+  [
+    abbr,
+    abstract,
+    additional_info,
+    altmetric,
+    annotation,
+    arxiv,
+    award,
+    award_name,
+    biorxiv,
+    bibtex_show,
+    blog,
+    code,
+    conference,
+    equal_contribution,
+    google_scholar_id,
+    html,
+    inspirehep_id,
+    pdf,
+    poster,
+    preview,
+    selected,
+    slides,
+    sort_order,
+    supp,
+    venue,
+    video,
+    website,
+  ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: 6 # leave blank to always show all authors
@@ -326,17 +355,17 @@ external_links:
 imagemagick:
   enabled: true # enables responsive images for your site (recommended, see https://github.com/alshedivat/al-folio/issues/537)
   widths:
-  - 480
-  - 800
-  - 1400
+    - 480
+    - 800
+    - 1400
   input_directories:
-  - assets/img/
+    - assets/img/
   input_formats:
-  - ".jpg"
-  - ".jpeg"
-  - ".png"
-  - ".tiff"
-  - ".gif"
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".tiff"
+    - ".gif"
   output_formats:
     webp: "-quality 85"
 

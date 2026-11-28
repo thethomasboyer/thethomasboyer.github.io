@@ -82,7 +82,8 @@
             {%- assign more_authors_show = more_authors_show | append: ', ' -%}
           {%- endunless -%}
         {%- endfor -%}
-        , <span class="more-authors-wrapper" data-more-authors="{{ more_authors_show | escape }}">
+        ,
+        <span class="more-authors-wrapper" data-more-authors="{{ more_authors_show | escape }}">
           <span class="more-authors-text"></span>
           <button
             type="button"
@@ -113,8 +114,9 @@
             "
           >
             {{- more_authors_hide -}}
-          </button>
-        </span>, {% for author in entry.author_array offset: trailing_author_offset limit: trailing_author_limit -%}
+          </button> </span
+        >,
+        {% for author in entry.author_array offset: trailing_author_offset limit: trailing_author_limit -%}
           {%- unless forloop.first -%}, {% endunless -%}
           {%- include bib_author.liquid author=author equal_contributors=equal_contributors -%}
         {%- endfor -%}
@@ -358,7 +360,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 
